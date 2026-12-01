@@ -15,6 +15,7 @@
         <nav class="site-nav" aria-label="Sections">
             <ul>
                 <li><a href="#highlights">Highlights</a></li>
+                <li><a href="#simulator">Simulator</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#research">Research</a></li>
                 <li><a href="#group">Group</a></li>
@@ -63,6 +64,29 @@
                     <p class="hl-action" aria-hidden="true">View on GitHub <span class="hl-arrow">&rarr;</span></p>
                 </li>
             </ul>
+        </section>
+
+        <section id="simulator" aria-labelledby="simulator-heading">
+            <h2 id="simulator-heading">DrillPyze Lite in Action</h2>
+            <p><a href="https://romanshor.github.io/DrillPyze/lite/">DrillPyze Lite</a> runs the full DrillPyze model in a web browser. These recordings show the same ten seconds of drilling in its demo mode: Well A, a 2,500 m directional well, with the bit started 0.1 m off bottom, the autodriller holding 80 kN weight on bit and the top drive set to 120 rpm. About 90 s in, the string is in stick-slip: the top drive turns steadily while the bit stalls and then spins up to more than twice the surface speed.</p>
+            <div class="sim-controls">
+                <button type="button" class="sim-toggle" id="sim-toggle" aria-pressed="false">Pause animations</button>
+                <a class="sim-launch" href="https://romanshor.github.io/DrillPyze/lite/#demo">Open the simulator in demo mode <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="sim-grid">
+                <figure class="sim-fig sim-fig-dials">
+                    <video class="sim-video" src="media/drillpyze-lite-dials.mp4" poster="media/drillpyze-lite-dials-poster.jpg" width="1000" height="760" muted loop playsinline preload="metadata" aria-describedby="sim-dials-cap"></video>
+                    <figcaption id="sim-dials-cap"><strong>Driller&rsquo;s display.</strong> Surface measurements are the needles and the model&rsquo;s downhole estimates are the orange arrows; the cyan diamonds are the set points.</figcaption>
+                </figure>
+                <figure class="sim-fig sim-fig-string">
+                    <video class="sim-video" src="media/drillpyze-lite-string.mp4" poster="media/drillpyze-lite-string-poster.jpg" width="1400" height="818" muted loop playsinline preload="metadata" aria-describedby="sim-string-cap"></video>
+                    <figcaption id="sim-string-cap"><strong>Along the string.</strong> The well path with the bit and BHA, and the rotary speed, torque, effective tension and temperature from surface to bit as the stick-slip wave travels down the string.</figcaption>
+                </figure>
+                <figure class="sim-fig sim-fig-energy">
+                    <video class="sim-video" src="media/drillpyze-lite-energy.mp4" poster="media/drillpyze-lite-energy-poster.jpg" width="1400" height="824" muted loop playsinline preload="metadata" aria-describedby="sim-energy-cap"></video>
+                    <figcaption id="sim-energy-cap"><strong>Energy flow.</strong> Where the rig&rsquo;s power goes, averaged over one second: mud pumps, top drive, drawworks and solids control on the left, rock destruction, friction and hydraulic losses on the right.</figcaption>
+                </figure>
+            </div>
         </section>
 
         <section id="about" aria-labelledby="about-heading">

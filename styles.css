@@ -200,6 +200,10 @@ section li + li {
     margin-top: 0.55rem;
 }
 
+.refs a {
+    overflow-wrap: anywhere;          /* long DOIs and URLs wrap on phones */
+}
+
 .refs li,
 .projects li {
     padding-left: 0.2rem;
@@ -387,6 +391,68 @@ section li + li {
     transform: translateX(4px);
 }
 
+/* ---------- Simulator recordings ---------- */
+.sim-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    margin: 0.25rem 0 1.25rem;
+}
+
+.sim-toggle {
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    min-height: 44px;
+    padding: 0.45rem 1rem;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sim-toggle:hover {
+    background: var(--surface-2-hover);
+    border-color: var(--link);
+}
+
+.sim-launch {
+    font-weight: 600;
+}
+
+.sim-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.sim-fig {
+    margin: 0;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.sim-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fff;                 /* the simulator's own light theme */
+}
+
+.sim-fig figcaption {
+    padding: 0.75rem 1rem 0.9rem;
+    font-size: 0.92rem;
+    color: var(--text-muted);
+}
+
+.sim-fig figcaption strong {
+    color: var(--text);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
     text-align: center;
@@ -413,8 +479,8 @@ section li + li {
 
     .site-nav a {
         white-space: nowrap;
-        padding: 0.4rem 0.45rem;
-        font-size: 0.92rem;
+        padding: 0.4rem 0.38rem;
+        font-size: 0.875rem;
     }
 
     .intro {
